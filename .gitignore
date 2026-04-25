@@ -109,3 +109,7 @@ package.json
 /share/
 /src/
 odoo18env/
+odoo18env/
+__pycache__/
+*.pyc
+odoo18env/
