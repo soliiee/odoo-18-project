@@ -1,0 +1,111 @@
+# sphinx build directories
+_build/
+# Odoo configuration file (contains database password!)
+odoo.conf
+# Python virtual environment
+odoo18env/
+venv/
+env/
+.venv/
+
+# Odoo core (if you want to push only custom modules)
+# Uncomment these if you ONLY want custom modules:
+# odoo/
+# odoo-bin
+# requirements.txt
+# setup.py
+# setup/
+# debian/
+# doc/
+# *.md
+# LICENSE
+# COPYRIGHT
+
+# Custom modules that should stay
+!base_accounting_kit/
+!muk_web_theme/
+# Odoo database and temporary files
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+*.pyo
+
+# Log files
+*.log
+*.log.db
+
+# PID files
+*.pid
+
+# VS Code / IDE specific folders
+.vscode/
+.idea/
+*.swp
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Odoo local addons (keep only your custom modules)
+/enterprise/
+/addons/
+
+# Session storage
+sessions/
+
+# Config directory
+config/
+
+# Odoo filestore
+.filestore/
+# dotfiles
+.*
+!.gitignore
+!.github
+!.mailmap
+!.weblate.json
+# compiled python files
+*.py[co]
+__pycache__/
+# setup.py egg_info
+*.egg-info
+# emacs backup files
+*~
+# hg stuff
+*.orig
+status
+# odoo filestore
+odoo/filestore
+# maintenance migration scripts
+odoo/addons/base/maintenance
+# window installation config file
+/odoo.conf
+
+# generated for windows installer?
+install/win32/*.bat
+install/win32/meta.py
+
+# needed only when building for win32
+setup/win32/static/less/
+setup/win32/static/wkhtmltopdf/
+setup/win32/static/postgresql*.exe
+
+# js tooling
+node_modules
+jsconfig.json
+tsconfig.json
+package-lock.json
+package.json
+.husky
+
+# various virtualenv
+/bin/
+/build/
+/dist/
+/include/
+/lib/
+/man/
+/share/
+/src/
+odoo18env/
